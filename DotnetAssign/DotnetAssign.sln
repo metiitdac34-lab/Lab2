@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoApp", "DemoApp\DemoApp.csproj", "{9ED4F47D-157C-2A60-1689-ADD58DB0890D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shubh", "Shubh1\Shubh.csproj", "{E87CC8B8-DB36-FF7E-1ED6-15BF5A91A373}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9ED4F47D-157C-2A60-1689-ADD58DB0890D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ED4F47D-157C-2A60-1689-ADD58DB0890D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ED4F47D-157C-2A60-1689-ADD58DB0890D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ED4F47D-157C-2A60-1689-ADD58DB0890D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E87CC8B8-DB36-FF7E-1ED6-15BF5A91A373}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E87CC8B8-DB36-FF7E-1ED6-15BF5A91A373}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E87CC8B8-DB36-FF7E-1ED6-15BF5A91A373}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E87CC8B8-DB36-FF7E-1ED6-15BF5A91A373}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D36933DD-588C-4B59-B4E5-79FCAA80F4C4}
+	EndGlobalSection
+EndGlobal

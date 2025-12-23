@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9MCnUXwu4yA=",
+  "success": true,
+  "projectFilePath": "/home/cdac/shubham/Dotnet/DemoShapeApp/DemoShapeApp.csproj",
+  "expectedPackageFiles": [
+    "/home/cdac/.nuget/packages/geometry.shubham.shape/1.0.1/geometry.shubham.shape.1.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

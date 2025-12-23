@@ -1,0 +1,5 @@
+/home/cdac/shubham/DatabaseDotnet/DemoApp3/obj/Debug/net9.0/DemoApp3.csproj.AssemblyReference.cache
+/home/cdac/shubham/DatabaseDotnet/DemoApp3/obj/Debug/net9.0/DemoApp3.GeneratedMSBuildEditorConfig.editorconfig
+/home/cdac/shubham/DatabaseDotnet/DemoApp3/obj/Debug/net9.0/DemoApp3.AssemblyInfoInputs.cache
+/home/cdac/shubham/DatabaseDotnet/DemoApp3/obj/Debug/net9.0/DemoApp3.AssemblyInfo.cs
+/home/cdac/shubham/DatabaseDotnet/DemoApp3/obj/Debug/net9.0/DemoApp3.csproj.CoreCompileInputs.cache

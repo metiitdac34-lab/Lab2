@@ -1,0 +1,14 @@
+/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps
+/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.deps.json
+/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.runtimeconfig.json
+/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.dll
+/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.pdb
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.GeneratedMSBuildEditorConfig.editorconfig
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.AssemblyInfoInputs.cache
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.AssemblyInfo.cs
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.csproj.CoreCompileInputs.cache
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.dll
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/refint/DemoApps.dll
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.pdb
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/DemoApps.genruntimeconfig.cache
+/home/cdac/shubham/Dotnet/DemoApps/obj/Release/net9.0/ref/DemoApps.dll

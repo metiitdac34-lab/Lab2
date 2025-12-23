@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Geometry.Shubham.Shape</id>
+    <version>1.0.1</version>
+    <authors>DemoApps</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.runtimeconfig.json" target="lib/net9.0/DemoApps.runtimeconfig.json" />
+    <file src="/home/cdac/shubham/Dotnet/DemoApps/bin/Release/net9.0/DemoApps.dll" target="lib/net9.0/DemoApps.dll" />
+  </files>
+</package>

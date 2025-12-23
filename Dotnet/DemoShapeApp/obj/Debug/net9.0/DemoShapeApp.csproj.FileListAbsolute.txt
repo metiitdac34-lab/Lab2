@@ -1,0 +1,17 @@
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoShapeApp
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoShapeApp.deps.json
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoShapeApp.runtimeconfig.json
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoShapeApp.dll
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoShapeApp.pdb
+/home/cdac/shubham/Dotnet/DemoShapeApp/bin/Debug/net9.0/DemoApps.dll
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.csproj.AssemblyReference.cache
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.AssemblyInfoInputs.cache
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.AssemblyInfo.cs
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.csproj.CoreCompileInputs.cache
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShap.41847BA7.Up2Date
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.dll
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/refint/DemoShapeApp.dll
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.pdb
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/DemoShapeApp.genruntimeconfig.cache
+/home/cdac/shubham/Dotnet/DemoShapeApp/obj/Debug/net9.0/ref/DemoShapeApp.dll

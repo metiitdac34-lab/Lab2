@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DemoShapeApp/1.0.0": {
+        "dependencies": {
+          "Geometry.Shubham.Shape": "1.0.1"
+        },
+        "runtime": {
+          "DemoShapeApp.dll": {}
+        }
+      },
+      "Geometry.Shubham.Shape/1.0.1": {
+        "runtime": {
+          "lib/net9.0/DemoApps.dll": {
+            "assemblyVersion": "1.0.1.0",
+            "fileVersion": "1.0.1.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DemoShapeApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Geometry.Shubham.Shape/1.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zcu0saW3Qs3Amrk/Xz9+WNcqNi82aCBbKg2yJ2YdAr4dYdQCcy20UtkT92aQBSe8xOZPFUUyuEG/VxCro3uX6w==",
+      "path": "geometry.shubham.shape/1.0.1",
+      "hashPath": "geometry.shubham.shape.1.0.1.nupkg.sha512"
+    }
+  }
+}

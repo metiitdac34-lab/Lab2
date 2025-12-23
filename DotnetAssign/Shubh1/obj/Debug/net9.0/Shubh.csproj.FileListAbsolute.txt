@@ -1,0 +1,14 @@
+/home/cdac/shubham/DotnetAssign/Shubh1/bin/Debug/net9.0/Shubh
+/home/cdac/shubham/DotnetAssign/Shubh1/bin/Debug/net9.0/Shubh.deps.json
+/home/cdac/shubham/DotnetAssign/Shubh1/bin/Debug/net9.0/Shubh.runtimeconfig.json
+/home/cdac/shubham/DotnetAssign/Shubh1/bin/Debug/net9.0/Shubh.dll
+/home/cdac/shubham/DotnetAssign/Shubh1/bin/Debug/net9.0/Shubh.pdb
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.GeneratedMSBuildEditorConfig.editorconfig
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.AssemblyInfoInputs.cache
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.AssemblyInfo.cs
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.csproj.CoreCompileInputs.cache
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.dll
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/refint/Shubh.dll
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.pdb
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/Shubh.genruntimeconfig.cache
+/home/cdac/shubham/DotnetAssign/Shubh1/obj/Debug/net9.0/ref/Shubh.dll

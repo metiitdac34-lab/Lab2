@@ -1,0 +1,20 @@
+<project>
+
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>course.java.assignment</groupId>
+    <artifactId>demo1</artifactId>
+    <version>1.0.0</version>
+
+    <properties>
+        <maven.compiler.release>24</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+    <dependencies>
+        <dependency>
+            <groupId>course.java.assignment</groupId>
+            <artifactId>MetTours</artifactId>
+            <version>1.0.0</version>
+        </dependency>
+    </dependencies>
+
+</project>
